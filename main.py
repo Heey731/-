@@ -1,4 +1,9 @@
 import sys
+import os
+
+# Add project root to sys.path to allow running from src/
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import tkinter as tk
 from src.ui.cli import CLI
 from src.ui.gui import BoardGameGUI
